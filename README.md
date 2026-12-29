@@ -1,14 +1,59 @@
-<p align="center">
-  <img width="100%" alt="Kaithepalli Rajasekhar | DevOps and AI Engineering" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:164E63&amp;height=180&amp;section=header&amp;text=Kaithepalli%20Rajasekhar&amp;fontSize=43&amp;fontColor=FFFFFF&amp;fontAlignY=40&amp;desc=DevOps%20%7C%20Cloud%20%7C%20AI%20Engineering&amp;descSize=19&amp;descAlignY=69" />
-</p>
+<!-- ==================== PREMIUM PROFILE HEADER ==================== -->
 
-<h1 align="center">Kaithepalli Rajasekhar</h1>
-<p align="center"><strong>DevOps Engineer | Cloud &amp; Infrastructure Automation | AI Engineering</strong></p>
-<p align="center">3+ years of DevOps experience · Cloud-native infrastructure · Intelligent applications</p>
-<p align="center">
-  <a href="https://github.com/kaithepallirajasekhar3"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-  <a href="https://github.com/kaithepallirajasekhar3?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Explore%20Repositories-164E63?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-</p>
+<div align="center">
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0F172A,70:164E63,100:0891B2&height=240&section=header&text=Kaithepalli%20Rajasekhar&fontSize=42&fontColor=FFFFFF&fontAlignY=34&desc=DevOps%20Engineer%20%7C%20Cloud%20%7C%20AI%20Engineering&descSize=19&descAlignY=54" alt="Kaithepalli Rajasekhar"/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&lines=DevOps+Engineer+%7C+3%2B+Years+of+Experience;Cloud+Infrastructure+%26+Automation;Kubernetes+%7C+Terraform+%7C+CI%2FCD;Generative+AI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;Engineering+Reliable+and+Intelligent+Systems" alt="Professional Expertise"/>
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/EXPERIENCE-3%2B%20YEARS-0891B2?style=for-the-badge&labelColor=0F172A"/>
+  <img src="https://img.shields.io/badge/DOMAIN-DEVOPS-0891B2?style=for-the-badge&labelColor=0F172A"/>
+  <img src="https://img.shields.io/badge/SKILLS-AI%20ENGINEERING-0891B2?style=for-the-badge&labelColor=0F172A"/>
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/AWS-0F172A?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/>
+  <img src="https://img.shields.io/badge/Kubernetes-0F172A?style=for-the-badge&logo=kubernetes&logoColor=326CE5"/>
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED"/>
+  <img src="https://img.shields.io/badge/Terraform-0F172A?style=for-the-badge&logo=terraform&logoColor=844FBA"/>
+  <img src="https://img.shields.io/badge/Jenkins-0F172A?style=for-the-badge&logo=jenkins&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=FFD43B"/>
+  <img src="https://img.shields.io/badge/LangChain-0F172A?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langgraph&logoColor=white"/>
+
+  <br/><br/>
+
+  <h3>Automating Infrastructure. Engineering Intelligent Systems.</h3>
+
+  <p>
+    Cloud-Native Architecture &nbsp;·&nbsp;
+    Infrastructure Automation &nbsp;·&nbsp;
+    Artificial Intelligence
+  </p>
+
+  <br/>
+
+  <a href="https://github.com/kaithepallirajasekhar3">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://github.com/kaithepallirajasekhar3?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_Projects-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://github.com/kaithepallirajasekhar3?tab=overview">
+    <img src="https://img.shields.io/badge/Contributions-164E63?style=for-the-badge&logo=git&logoColor=white"/>
+  </a>
+
+  <br/><br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0891B2,100:020617&height=3" width="100%"/>
+
+</div>
+
+<!-- ==================== END PROFILE HEADER ==================== -->
 
 ---
 
