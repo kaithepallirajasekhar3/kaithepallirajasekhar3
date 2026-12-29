@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Kaithepalli Rajasekhar — DevOps Engineer</title>
+  <desc id="desc">3+ years of DevOps experience. Cloud infrastructure, automation and AI engineering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111820"/><stop offset="1" stop-color="#080C11"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9C7944"/><stop offset="0.5" stop-color="#E4C99A"/><stop offset="1" stop-color="#9C7944"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#D3B67F" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="330" rx="12" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="328" rx="11" fill="none" stroke="#D3B67F" stroke-opacity=".3"/>
+  <rect x="860" y="18" width="320" height="294" fill="url(#grid)"/>
+  <path d="M60 50H124" stroke="url(#gold)" stroke-width="3"/>
+  <text x="60" y="81" fill="#DCC18E" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3.3">ENGINEERING PORTFOLIO</text>
+  <text x="57" y="150" fill="#F3F1ED" font-family="Georgia, 'Times New Roman', serif" font-size="57" font-weight="400" letter-spacing="-1.4">Kaithepalli Rajasekhar</text>
+  <text x="60" y="195" fill="#E0C79D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">DevOps Engineer</text>
+  <text x="60" y="230" fill="#B4BDC7" font-family="Arial, Helvetica, sans-serif" font-size="19">Cloud Infrastructure  ·  Automation  ·  AI Engineering</text>
+  <path d="M60 259H780" stroke="#A88C60" stroke-opacity=".45"/>
+  <text x="60" y="290" fill="#E6D6BD" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.1">3+ YEARS OF DEVOPS EXPERIENCE</text>
+  <path d="M850 47V283" stroke="#D3B67F" stroke-opacity=".25"/>
+  <g fill="none" stroke="#D3B67F">
+    <path d="M1020 66L1107 116V216L1020 266L933 216V116Z" stroke-opacity=".28"/>
+    <path d="M1020 82L1093 124V208L1020 250L947 208V124Z" stroke-opacity=".7"/>
+    <path d="M1020 92L1084 129V203L1020 240L956 203V129Z" stroke-opacity=".18"/>
+    <path d="M1020 66V49M1107 116L1128 104M1107 216L1128 228M1020 266V283M933 216L912 228M933 116L912 104" stroke-opacity=".45"/>
+  </g>
+  <text x="1020" y="180" fill="#E5C997" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle" font-size="59" letter-spacing="-4">KR</text>
+  <path d="M995 198H1045" stroke="url(#gold)" stroke-width="1.5"/>
+</svg>
